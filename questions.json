@@ -1,0 +1,183 @@
+{
+  "heading": "Elapsed Time",
+  "topics": [
+    {
+      "heading": "Elapsed Time",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Sophia sees a clock showing a flight’s departure time. What time will it be in 30 minutes?<br><img width='25%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "1:45" },
+      { "text": "2:00" },
+      { "text": "1:15" },
+      { "text": "1:30" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Another clock shows a departure time. Can you calculate what time it will be in 15 minutes?<br><img width='25%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "6:00" },
+      { "text": "5:45" },
+      { "text": "5:15" },
+      { "text": "6:15" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Sophia is checking a flight that departs soon. What time will it be in 30 minutes?<br><img width='25%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "9:00" },
+      { "text": "9:15" },
+      { "text": "9:30" },
+      { "text": "9:45" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "A colleague asks Sophia to check a clock. What time will it be in 45 minutes?<br><img width='25%' src='./assests/images/4.png'>",
+    "options": [
+      { "text": "10:30" },
+      { "text": "11:15" },
+      { "text": "11:30" },
+      { "text": "11:45" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Sophia notices a flight scheduled to depart soon. What time will it be in 15 minutes?<br><img width='25%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "3:00" },
+      { "text": "3:15" },
+      { "text": "3:30" },
+      { "text": "3:45" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "Look at this clock. What time will it be in 1 hour?<br><img width='25%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "2:30" },
+      { "text": "3:00" },
+      { "text": "3:30" },
+      { "text": "3:45" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Another flight is set to take off. Look at this clock. What time will it be in 30 minutes?<br><img width='25%' src='./assests/images/7.png'>",
+    "options": [
+      { "text": "8:15" },
+      { "text": "8:30" },
+      { "text": "8:45" },
+      { "text": "9:00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Sophia looks at a clock and calculates what time it will be in 3 hours?<br><img width='25%' src='./assests/images/8.png'>",
+    "options": [
+      { "text": "5:15" },
+      { "text": "6:15" },
+      { "text": "7:15" },
+      { "text": "8:15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "A long-haul flight departs soon. Look at this clock. What time will it be in 15 minutes?<br><img width='25%' src='./assests/images/9.png'>",
+    "options": [
+      { "text": "11:15" },
+      { "text": "11:30" },
+      { "text": "11:45" },
+      { "text": "12:00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Sophia needs to check another schedule. Look at this clock. What time will it be in 30 minutes?<br><img width='25%' src='./assests/images/10.png'>",
+    "options": [
+      { "text": "10:00" },
+      { "text": "10:15" },
+      { "text": "10:30" },
+      { "text": "10:45" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "Sophia looks at a clock showing the current time. What time will it be in 5 hours?<br><img width='17%' src='./assests/images/11.png'>",
+    "inputBox": {
+            "row1": [
+              { "operand": ""},
+              { "operand": ":"},
+              { "operand": "" }
+            ]
+          },
+    "answer": ["9","00"]
+  },
+  {
+    "questionNo": 12,
+    "question": "A clock shows the departure time for a flight. What time will it be in 30 minutes?<br><img width='17%' src='./assests/images/12.png'>",
+    "inputBox": {
+            "row1": [
+              { "operand": ""},
+              { "operand": ":"},
+              { "operand": "" }
+            ]
+          },
+    "answer": ["2","30"]
+  },
+  {
+    "questionNo": 13,
+    "question": "Sophia checks a flight schedule. Look at this clock. What time will it be in 45 minutes?<br><img width='17%' src='./assests/images/13.png'>",
+    "inputBox": {
+            "row1": [
+              { "operand": ""},
+              { "operand": ":"},
+              { "operand": "" }
+            ]
+          },
+    "answer": ["5","45"]
+  },
+  {
+    "questionNo": 14,
+    "question": "Below given clock shows the boarding time. What time will it be in 30 minutes?<br><img width='17%' src='./assests/images/14.png'>",
+    "inputBox": {
+            "row1": [
+              { "operand": ""},
+              { "operand": ":"},
+              { "operand": "" }
+            ]
+          },
+    "answer": ["7","45"]
+  },
+  {
+    "questionNo": 15,
+    "question": "Sophia looks at the arrival clock for a delayed flight. What time will it be in 2 hours?<br><img width='17%' src='./assests/images/15.png'>",
+    "inputBox": {
+            "row1": [
+              { "operand": ""},
+              { "operand": ":"},
+              { "operand": "" }
+            ]
+          },
+    "answer": ["3","25"]
+  }
+]
+
+
+
+    }
+  ]
+}
